@@ -358,3 +358,19 @@ html:has(body.paused){scroll-behavior:auto}
 .paused *,.paused *::before,.paused *::after{transition:none!important;animation:none!important}
 .paused .watch[data-reveal]{opacity:1;transform:none}
 .paused #pointer{display:none}
+
+.form-privacy {margin-top:1.55rem;font-size:.94rem;line-height:1.55;color:var(--muted)}
+.form-privacy a,.policies a:hover {color:#fff;text-decoration:underline;text-underline-offset:.2em}
+.form-privacy+.submission {margin-top:1.25rem}
+.policies {display:flex;flex-wrap:wrap;gap:.45rem clamp(1rem,2.4vw,3rem);color:#e1e2e5}
+.policies a {padding-block:.55rem}
+footer .wrap {flex-wrap:wrap}
+.reach a {overflow-wrap:anywhere;max-width:100%}
+@media(max-width:900px){
+  .policies {flex-basis:100%;order:2}
+  footer .wrap>span {order:3}
+}
+@media(max-width:460px){
+  .policies {flex-direction:column;align-items:flex-start;gap:0}
+  .reach a {font-size:clamp(1.05rem,5.55vw,1.46rem)}
+}

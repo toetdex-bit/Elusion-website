@@ -283,7 +283,7 @@ function quoteForm(){
   const method=$('#method'), status=$('#result'), fallback=$('.fallback');
   const draft=$('#draft'), mail=$('#mail-link'), copy=$('#copy');
   const names={name:'Naam',company:'Bedrijfsnaam',email:'E-mailadres',phone:'Telefoonnummer',website:'Gewenste type website',budget:'Geschat budget',message:'Beschrijving van het project'};
-  const address='toetdex@gmail.com';
+  const address='elusionsites@gmail.com';
   let endpoint;
   try {
     const url=new URL(window.ELUSION_FORM_ENDPOINT);
@@ -291,7 +291,10 @@ function quoteForm(){
   } catch { /* Without an endpoint, keep the explicit email handoff. */ }
   if(endpoint){
     submit.textContent='Aanvraag versturen';
-    method.textContent='We gebruiken je gegevens om je aanvraag te beantwoorden.';
+    method.textContent='Je aanvraag wordt rechtstreeks naar Elusion verstuurd.';
+  } else {
+    submit.textContent='Open in e-mailapp';
+    method.textContent='Je verstuurt de aanvraag zelf vanuit je e-mailapp.';
   }
   submit.disabled=false;
   const budget=form.elements.namedItem('budget');
@@ -341,6 +344,7 @@ function quoteForm(){
       location.href=mail.href;
       return;
     }
+    let failureMessage='De verzending is niet bevestigd.';
     const controller=new AbortController();
     const timeout=setTimeout(()=>controller.abort(),15000);
     submit.disabled=true;
@@ -350,13 +354,17 @@ function quoteForm(){
     status.textContent='Aanvraag wordt verstuurd…';
     try {
       const response=await fetch(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},signal:controller.signal});
-      if(!response.ok)throw Error('Request rejected');
+      if(!response.ok){
+        if(response.status===429)failureMessage='Er zijn te veel aanvragen in korte tijd verstuurd. Wacht even voordat je opnieuw probeert.';
+        else if(response.status===400 || response.status===422)failureMessage='De aanvraag kon niet worden verwerkt. Controleer je gegevens.';
+        throw Error('Request rejected');
+      }
       const confirmation=await response.json();
       if(confirmation.ok!==true && confirmation.success!==true)throw Error('No confirmation');
-      status.textContent='Bedankt! Je aanvraag is ontvangen. We nemen contact met je op.';
+      status.textContent='Bedankt! Je aanvraag is ontvangen. We nemen zo snel mogelijk contact met je op.';
       form.reset();
     } catch {
-      status.textContent='De verzending is niet bevestigd. Je gegevens staan nog in het formulier. Probeer het opnieuw of mail je aanvraag naar '+address+'.';
+      status.textContent=failureMessage+' Je gegevens staan nog in het formulier. Probeer het opnieuw of mail je aanvraag naar '+address+'.';
       prepareMail(data);
     } finally {
       clearTimeout(timeout);

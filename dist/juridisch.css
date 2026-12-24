@@ -1,0 +1,47 @@
+.legal {--paper:#f3f4f6;--ink:#101114}
+.legal-bar,.legal-meta {display:flex;justify-content:space-between;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.legal-bar {min-height:var(--bar);padding-block:1.25rem;font-size:.95rem}
+.legal-bar>a:last-child:hover,.legal footer a:hover {text-decoration:underline;text-underline-offset:.25em}
+.legal-intro {padding:clamp(3.2rem,7vw,8rem) 0 clamp(3rem,6.8vw,7.5rem);border-top:1px solid #343539}
+.legal h1 {white-space:normal;font-size:clamp(1.62rem,8.35vw,10rem);line-height:1.02;letter-spacing:-.069em;font-weight:470;margin:0 0 .45em}
+.legal-intro>p {font-size:clamp(1.18rem,1.85vw,2.05rem);max-width:38em;color:#c5c6cb;line-height:1.4;text-wrap:pretty}
+.legal-meta {margin-top:2.6rem;color:#c5c6cb;font-size:.94rem}
+.legal-meta .button {font-size:.96rem;min-height:3rem;padding-inline:1.45rem}
+.legal-content {background:var(--paper);color:var(--ink);padding-block:clamp(3rem,6vw,7rem)}
+.legal-layout {display:grid;grid-template-columns:30% minmax(0,1fr);gap:8%;align-items:start}
+.legal aside {position:sticky;top:2.6rem;max-height:calc(100vh - 5.2rem);overflow:auto;padding:.45rem}
+.legal aside p {font-size:1.2rem;font-weight:540;margin-bottom:1.25rem}
+.legal aside a {display:block;padding:.68rem 0;color:#50535a;border-top:1px solid #caccd0;font-size:1rem}
+.legal aside a:hover {color:#101114;text-decoration:underline;text-underline-offset:.18em}
+.legal article {max-width:48rem;min-width:0}
+.legal article section {scroll-margin-top:2.4rem}
+.legal article section+section {margin-top:2.7rem;padding-top:2.7rem;border-top:1px solid #caccd0}
+.legal article h2 {font-size:clamp(1.6rem,2.65vw,3rem);line-height:1.1;letter-spacing:-.05em;font-weight:520;text-wrap:balance;overflow-wrap:anywhere}
+.legal article p {margin-top:1.1rem;font-size:clamp(1.04rem,1.28vw,1.32rem);letter-spacing:-.015em;line-height:1.62;color:#34363b;overflow-wrap:anywhere}
+.legal article a {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.legal article a:hover {color:#000}
+.legal footer a {padding-block:.5rem}
+@media(max-width:880px){
+ .legal-layout {display:block}
+ .legal aside {position:static;max-height:none;overflow:visible;margin-bottom:3.3rem;padding:0}
+ .legal article {max-width:none}
+}
+@media(max-width:540px){
+ .legal-bar .brand {font-size:1.5rem}
+ .legal-bar {font-size:.88rem}
+ .legal-meta {align-items:flex-start;flex-direction:column;margin-top:1.8rem}
+ .legal h1 {font-size:8.75vw}
+ .legal footer .wrap {display:grid;gap:.5rem;justify-items:start}
+}
+@media print{
+ .legal aside,.legal-bar,.legal footer,.legal-meta .button {display:none}
+ .legal,.legal-content,.legal-intro>p,.legal-meta,.legal article p,html {color:#000;background:white}
+ .legal .wrap {width:100%}
+ .legal main {overflow:visible}
+ .legal-layout {display:block}
+ .legal-intro,.legal-content {padding:1rem 0}
+ .legal h1 {font-size:26pt}
+ .legal article h2 {font-size:15pt;break-after:avoid}
+ .legal article p {font-size:11pt}
+ .legal article section+section {padding-top:1rem;margin-top:1rem}
+}
