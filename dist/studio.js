@@ -282,7 +282,7 @@ function quoteForm(){
   const form=$('#offerte'), submit=form.querySelector('button[type=submit]');
   const method=$('#method'), status=$('#result'), fallback=$('.fallback');
   const draft=$('#draft'), mail=$('#mail-link'), copy=$('#copy');
-  const names={name:'Naam',company:'Bedrijfsnaam',email:'E-mailadres',phone:'Telefoonnummer',website:'Gewenste type website',budget:'Geschat budget',message:'Beschrijving van het project'};
+  const names={name:'Naam',company:'Bedrijfsnaam',email:'E-mailadres',phone:'Telefoonnummer',website:'Gewenste type website',budget:'Geschat budget (excl. btw)',message:'Beschrijving van het project'};
   const address='elusionsites@gmail.com';
   let endpoint;
   try {
