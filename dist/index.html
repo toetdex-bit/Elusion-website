@@ -18,6 +18,7 @@
   <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/chrome.webp" as="image">
   <link rel="stylesheet" href="elusion.css">
+  <link rel="stylesheet" href="portfolio.css">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Organization","@id":"https://elusion.nl/#organization","name":"Elusion","url":"https://elusion.nl/","logo":"https://elusion.nl/assets/elusion-white.webp","telephone":"+31633633848","email":"elusionsites@gmail.com","founder":[{"@type":"Person","name":"Tygo Agbamuche"},{"@type":"Person","name":"Dex Toet"}],"description":"Creatief digitaal bedrijf voor webdesign, websiteontwikkeling en 3D-animaties."}
@@ -42,6 +43,7 @@
         <a href="#home" aria-current="location">Home</a>
         <a href="#services">Services</a>
         <a href="#over-ons">Over ons</a>
+        <a href="#portfolio">Portfolio</a>
         <a href="#werkwijze">Onze werkwijze</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -123,6 +125,38 @@
             <p class="founders">Opgericht door <strong>Tygo Agbamuche</strong> en <strong>Dex Toet</strong></p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio dark" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <h2 id="portfolio-title" data-reveal>Portfolio.</h2>
+        <article class="work" aria-labelledby="hanoi-title" data-reveal>
+          <a class="work-link" href="hanoi.html" aria-labelledby="hanoi-cta hanoi-title">
+            <div class="work-cover">
+              <img src="hanoi-preview.webp" alt="" width="1348" height="777" loading="lazy" decoding="async">
+            </div>
+            <div class="work-info">
+              <p class="eyebrow">Restaurantdemo</p>
+              <h3 id="hanoi-title">Hanoi <span>Old Quarter</span></h3>
+              <p class="work-detail">Blader door de Vietnamese menukaart, wissel tussen Nederlands en Engels en probeer de reserveringsopties uit.</p>
+              <span class="button primary" id="hanoi-cta">Bekijk demo</span>
+            </div>
+          </a>
+        </article>
+        <article class="work salon-work" id="velor" aria-labelledby="salon-title" data-reveal>
+          <a class="work-link" href="velor.html" aria-labelledby="velor-cta salon-title">
+            <div class="work-cover">
+              <img src="velor-cover.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work-info">
+              <p class="eyebrow">Demo herenkapper</p>
+              <h3 id="salon-title">Velor</h3>
+              <p class="work-detail">Vergelijk een kapsel voor en na, blader door het lookbook en probeer de afspraakmodule van deze fictieve herensalon.</p>
+              <span class="button primary" id="velor-cta">Bekijk demo</span>
+            </div>
+          </a>
+        </article>
       </div>
     </section>
 

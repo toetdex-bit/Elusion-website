@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanoi Old Quarter · Restaurantdemo van Elusion</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Bekijk de restaurantdemo van Elusion met een interactieve menukaart in het Nederlands en Engels.">
+<meta name="theme-color" content="#a02319">
+<link rel="icon" href="temple.svg"><link rel="preload" href="Fraunces_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="hanoi.css">
+<script src="hanoi-demo.js" defer></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18M8 14h.3m3.7 0h.3m3.7 0h.3M8 17.5h.3m3.7 0h.3"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9q2-.5 4 .3M5 13q2-.5 4 .3M15 9.3q2-.8 4-.3m-4 4.3q2-.8 4-.3"/></symbol>
+<symbol id="lotus" viewBox="0 0 64 44"><path d="M32 40Q9 23 32 2q23 21 0 38ZM22 15Q16 10 8 9q-1 24 24 31 25-7 24-31-8 1-14 6M10 24q-6-2-9-1 6 18 31 17 25 1 31-17-3-1-9 1M32 40V18"/></symbol>
+</svg>
+<div class="demo"><div class="demo-inner wrap">
+  <span><img src="assets/elusion-white.webp" width="32" height="32" alt="Elusion"><span data-t="Restaurant demo">Restaurantdemo</span></span>
+  <a href="./#portfolio" data-t="Back to portfolio">Terug naar portfolio</a>
+</div></div>
+<main>
+<section class="hero paper" id="home">
+<header class="wrap">
+<a class="brand" href="#home" aria-label="Hanoi Old Quarter"><img src="temple.svg" alt=""><span>Hanoi<small>Old Quarter</small></span></a>
+<nav id="links" aria-label="Navigatie / Navigation"><a href="#menu" data-t="Menu">Menukaart</a><a href="#verhaal" data-t="Our story">Ons verhaal</a></nav>
+<div class="tools">
+<label class="lang"><select aria-label="Taal / Language"><option value="nl">NL</option><option value="en">EN</option></select></label>
+<button class="btn small" data-reserve><svg><use href="#cal"/></svg><span data-t="Book a table">Reserveren</span></button>
+<button class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
+</div>
+</header>
+<div class="scene" aria-hidden="true"></div>
+<div class="wrap stage">
+<div class="intro">
+<div class="eyebrow"><span data-t="Vietnamese restaurant in Amsterdam">Vietnamees restaurant in Amsterdam</span></div>
+<h1>Hanoi<br>Old Quarter</h1>
+<p data-t="A taste of Hanoi in the heart of Amsterdam. From fragrant phở to fresh summer rolls and grilled bún chả.">Proef de keuken van Hanoi met een kom geurige phở, verse lenterolletjes of bún chả van de grill.</p>
+<div class="actions">
+<a href="#menu" class="btn"><svg><use href="#book"/></svg><span class="long" data-t="View menu">Bekijk menukaart</span><span class="brief" data-t="Menu">Menukaart</span></a>
+<button class="btn outline" data-reserve><svg><use href="#cal"/></svg><span class="long" data-t="Book a table">Tafel reserveren</span><span class="brief" data-t="Book a table">Reserveren</span></button>
+</div>
+</div>
+<div class="plate">
+<img src="pho.webp" width="1254" height="1254" fetchpriority="high" alt="Phở bò tái">
+<svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+<defs><path id="arc1" d="M17 70a53 53 0 0 1 106 0"/><path id="arc2" d="M10 70a60 60 0 0 0 120 0"/></defs>
+<circle cx="70" cy="70" r="68" fill="#ffdb86"/>
+<g fill="none" stroke="currentColor"><circle cx="70" cy="70" r="64" stroke-width="1.5"/><circle cx="70" cy="70" r="45"/><circle cx="70" cy="70" r="41"/><use href="#lotus" x="36" y="45" width="68" height="49" stroke-width="2.4"/></g>
+<g fill="currentColor" text-anchor="middle" font-size="12" letter-spacing="2.4" font-weight="bold"><text><textPath href="#arc1" startOffset="50%">HANOI</textPath></text><text><textPath href="#arc2" startOffset="50%">OLD QUARTER</textPath></text><path d="m15 61 2.5 6 4 2-4 2-2.5 6-2-6-4-2 4-2zm110 0 2.5 6 4 2-4 2-2.5 6-2-6-4-2 4-2z"/></g></svg>
+</div>
+</div></section>
+<section id="menu" class="menu wrap block">
+<div class="ornament"><svg><use href="#lotus"/></svg></div>
+<h2 data-t="Our menu">Onze menukaart</h2>
+<div id="categories" role="group" aria-label="Menucategorieën / Menu categories"></div>
+<div id="items" aria-live="polite"></div>
+
+<p class="notes" data-t="Sample menu. Dishes and prices are for demonstration only.">Dit is een voorbeeldkaart. De gerechten en prijzen horen bij de demo.</p>
+</section>
+<section id="verhaal" class="story">
+<div class="wrap block">
+<img loading="lazy" src="old-quarter.webp" alt="" width="1122" height="1402">
+<div><div class="eyebrow" data-t="Our story">Ons verhaal</div>
+<h2 data-t="From Hanoi to Amsterdam">Van Hanoi naar Amsterdam</h2>
+<p data-t="On the streets of Hanoi, the day starts with a bowl of phở. Steam rises from the broth as you add fresh herbs, a squeeze of lime and a few slices of chilli.">In de straten van Hanoi begint de dag met een kom phở. De bouillon dampt nog als je er verse kruiden, een kneepje limoen en wat ringetjes chili aan toevoegt.</p>
+<p data-t="For a taste of the old quarter, try bún chả. Dip rice noodles and herbs into the dressing and enjoy them with pork straight from the grill.">Proef de oude wijk van Hanoi met bún chả. Doop de rijstnoedels en verse kruiden in de dressing en eet ze samen met het varkensvlees dat net van de grill komt.</p>
+<button class="btn red" data-reserve><svg><use href="#cal"/></svg><span data-t="Book a table">Reserveer een tafel</span></button>
+</div></div></section>
+</main>
+<footer class="paper">
+<div class="wrap foot">
+<a class="brand" href="#home" aria-label="Hanoi Old Quarter"><img loading="lazy" src="temple.svg" alt=""><span>Hanoi<small>Old Quarter</small></span></a>
+<p data-t="An independent demo by Elusion. This is not the restaurant’s official website.">Een eigen demo van Elusion. Dit is niet de officiële website van het restaurant.</p>
+<a class="back" href="./#portfolio" data-t="Back to portfolio">Terug naar portfolio</a>
+</div>
+</footer>
+<dialog aria-labelledby="reserveTitle" aria-describedby="reserveInfo">
+<button class="close" aria-label="Sluiten / Close">×</button>
+<div class="ornament"><svg><use href="#lotus"/></svg></div>
+<h2 id="reserveTitle" data-t="Book a table">Tafel reserveren</h2>
+<p id="reserveInfo" data-t="Try the reservation options in this demo. You cannot make a real booking here.">Probeer de opties in deze demo. Je kunt hier geen echte reservering maken.</p>
+<div class="choices">
+<label><span data-t="Guests">Personen</span><span class="option-box"><select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></span></label>
+<label><span data-t="Time">Tijdstip</span><span class="option-box"><select id="hour"><option>17:30</option><option>18:00</option><option>18:30</option><option selected>19:00</option><option>19:30</option><option>20:00</option></select></span></label>
+</div>
+<output class="sample" for="guests hour"></output>
+<button type="button" class="btn red dismiss" data-t="Close preview">Voorbeeld sluiten</button>
+</dialog>
+</body></html>

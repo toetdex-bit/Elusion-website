@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Velor — Herenkapper in Amsterdam | Elusion demo</title>
+  <meta name="description" content="Ontdek de fictieve herensalon Velor van Elusion. Bekijk de kapsels, vergelijk een transformatie en probeer de afspraakmodule.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#191511">
+  <meta property="og:title" content="Velor — Men's Hair Atelier">
+  <meta property="og:description" content="Een interactieve herenkapperdemo van Elusion.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <link rel="icon" href="velor-emblem.svg" type="image/svg+xml">
+  <link rel="preload" href="velor-cover.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="velor-serif.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="velor-italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="velor-atelier.css">
+  <script>document.documentElement.classList.add(location.hash ? 'direct' : 'arrival')</script>
+  <script src="velor-atelier.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 2v5M16.5 2v5M3 10h18m-13.2 4H8m3.9 0h.2m3.9 0h.2m-8.4 3.5H8m3.9 0h.2"/></g></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4 20 20M4 20 20 4" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="star" viewBox="0 0 40 52"><path fill="currentColor" d="M20 0C22 19 24 23 40 26 24 28 22 33 20 52 18 33 16 28 0 26 16 23 18 19 20 0Z"/></symbol>
+    <symbol id="wordmark" viewBox="0 0 3580 660" preserveAspectRatio="none">
+      <text x="0" y="638" font-size="1000" font-family="Velor,serif" textLength="3570" lengthAdjust="spacing" fill="currentColor">VELOR</text>
+    </symbol>
+    <defs>
+      <!-- Coordinates follow the crown in the original 1536 by 1024 portrait. -->
+      <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.000651041667 .0009765625)" d="M572 1090 505 808 563 691 589 667Q610 635 564 523Q548 496 561 454L557 446 562 431Q556 423 568 411Q560 399 574 391L590 385 590 378Q605 369 615 364L615 357 623 353 643 341 660 330 669 327 680 319 693 315 697 308 713 309 728 304 740 305 754 305 762 309 775 299 787 298 796 303 817 299 828 305 837 302 851 310 869 319 885 310 892 306 897 314 904 332 910 339 914 349 927 349 941 356 954 354 967 363 975 367 982 384 988 399 990 415 996 430 991 451 975 468 958 476 956 509 967 547 951 573 950 582 971 641 963 656 940 664 918 722 913 756 896 778 830 762 867 810 1090 895 1189 1100Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <div class="curtain" aria-hidden="true"><img src="velor-emblem.svg" alt="" width="90" height="85"><span>VELOR</span></div>
+
+  <header id="mast">
+    <div class="bar">
+      <a class="brand" href="#home" aria-label="Velor home"><img src="velor-emblem.svg" alt="" width="49" height="46"><span>Velor</span></a>
+      <nav id="nav" aria-label="Hoofdnavigatie">
+        <a href="#salon">De salon</a>
+        <a href="#behandelingen">Behandelingen</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a class="mobile-back" href="./#portfolio">Terug naar Elusion</a>
+      </nav>
+      <button class="pill ivory magnet main-book" data-book><svg aria-hidden="true"><use href="#calendar"/></svg>Afspraak maken</button>
+      <button id="menu" aria-label="Menu openen" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="main-title">
+      <div class="stage">
+        <img class="portrait" src="velor-cover.webp" alt="Golvend donker haar met een korte taper en een verzorgde stoppelbaard" width="1536" height="1024" fetchpriority="high">
+        <div class="tint"></div>
+        <h1 id="main-title"><span class="sr">Velor, herenkapper in Amsterdam</span><svg class="name" viewBox="0 0 3580 660" preserveAspectRatio="none" aria-hidden="true"><use href="#wordmark"/></svg></h1>
+        <img class="portrait front" src="velor-cover.webp" alt="" width="1536" height="1024">
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p class="kicker line">Men’s Hair Atelier <span>Amsterdam</span></p>
+          <p class="slogan" lang="en"><span>More than a haircut.</span> <em>A statement.</em></p>
+        </div>
+        <a class="scroll" href="#salon" aria-label="Ontdek de salon"><span></span>Scroll</a>
+        <div class="previews">
+          <a class="overline" href="#lookbook">Lookbook <span class="tiles" aria-hidden="true"></span></a>
+          <div class="miniatures">
+            <button data-photo="0" aria-label="Bekijk French crop"><img src="velor-tiny-0.webp" alt="" width="180" height="225"></button>
+            <button data-photo="1" aria-label="Bekijk Low taper"><img src="velor-tiny-1.webp" alt="" width="180" height="225"></button>
+            <button data-photo="2" aria-label="Bekijk Natural flow"><img src="velor-tiny-2.webp" alt="" width="180" height="225"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="salon" class="salon paper" aria-labelledby="salon-title">
+      <div class="page">
+        <div class="intro-row">
+          <p class="kicker line" data-reveal>De salon</p>
+          <div>
+            <h2 id="salon-title" data-reveal>Jouw haar.<br><em>Jouw ritme.</em></h2>
+            <p class="body-text" data-reveal>Een scherpe fade of juist wat meer lengte? We kijken naar de val van je haar, de vorm van je gezicht en de tijd die je ’s ochtends voor de spiegel hebt.</p>
+            <p class="body-text" data-reveal>Bij Velor aan de Amsterdamse gracht staan drie stoelen. In de jouwe nemen we de tijd, van het eerste gesprek tot de laatste warme handdoek.</p>
+            <a href="#team" class="text-link">Ontmoet de barbiers</a>
+          </div>
+        </div>
+        <div class="salon-image frame" data-reveal><img src="velor-atelier.webp" alt="De drie zwarte kappersstoelen aan de gracht, met spiegels van vloer tot plafond" width="1254" height="676" loading="lazy" data-parallax></div>
+      </div>
+    </section>
+
+    <section id="behandelingen" class="services paper" aria-labelledby="services-title">
+      <div class="page">
+        <div class="section-head" data-reveal>
+          <h2 id="services-title">Behandelingen</h2>
+          <p class="caption">Fictieve prijzen voor deze demo</p>
+        </div>
+        <div class="service-layout">
+          <div class="detail frame" data-reveal><img src="velor-detail.webp" alt="Een barbier knipt met een precisieschaar" width="768" height="1024" loading="lazy" data-parallax></div>
+          <div class="treatments" data-reveal>
+            <details open><summary><span>Knippen</span><span>vanaf € 45</span></summary>
+              <p>Een coupe op maat, gewassen en gestyled. Kies voor een klassieke snit met de schaar of een fade die naadloos overloopt.</p>
+              <button class="treatment" data-book="cut" data-min="45" data-price="45"><span>Wassen &amp; knippen</span><span>45 min</span><span>€ 45</span><span>Boek</span></button>
+              <button class="treatment" data-book="fade" data-min="60" data-price="55"><span>Fade &amp; finish</span><span>60 min</span><span>€ 55</span><span>Boek</span></button>
+            </details>
+            <details><summary><span>Baard</span><span>vanaf € 30</span></summary>
+              <p>We brengen je baard in vorm, scheren de contouren strak en sluiten af met een warme handdoek en baardolie.</p>
+              <button class="treatment" data-book="beard" data-min="30" data-price="30"><span>Baardverzorging</span><span>30 min</span><span>€ 30</span><span>Boek</span></button>
+              <button class="treatment" data-book="combo" data-min="75" data-price="70"><span>Haar &amp; baard</span><span>75 min</span><span>€ 70</span><span>Boek</span></button>
+            </details>
+            <details><summary><span>Kleuren</span><span>vanaf € 55</span></summary>
+              <p>Laat grijze haren zacht opgaan in je eigen kleur of ga voor een helder platinablond met een koele toner.</p>
+              <button class="treatment" data-book="grey" data-min="45" data-price="55"><span>Grijsblending</span><span>45 min</span><span>€ 55</span><span>Boek</span></button>
+              <button class="treatment" data-book="blond" data-min="150" data-price="155"><span>Platinablond</span><span>150 min</span><span>€ 155</span><span>Boek</span></button>
+            </details>
+            <details><summary><span>Styling</span><span>€ 25</span></summary>
+              <p>Van een strakke zijscheiding tot losse textuur. We föhnen je haar in vorm en laten zien hoe je de look thuis terugbrengt.</p>
+              <button class="treatment" data-book="style" data-min="30" data-price="25"><span>Wassen &amp; stylen</span><span>30 min</span><span>€ 25</span><span>Boek</span></button>
+            </details>
+            <details><summary><span>Haarverzorging</span><span>€ 35</span></summary>
+              <p>Een reinigende wasbeurt, hoofdhuidmassage en een verzorgend masker dat we afstemmen op de structuur van je haar.</p>
+              <button class="treatment" data-book="care" data-min="30" data-price="35"><span>Haarbehandeling</span><span>30 min</span><span>€ 35</span><span>Boek</span></button>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="book dark" id="lookbook" aria-labelledby="book-title">
+      <div class="page section-head" data-reveal>
+        <h2 id="book-title">Look<em>book</em></h2>
+        <div class="browse" aria-label="Blader door de kapsels"><button id="prev" class="text-link">Vorige</button><span></span><button id="next" class="text-link">Volgende</button></div>
+      </div>
+      <div class="reel" role="region" aria-label="Kapsels, horizontaal scrollbaar" tabindex="0" data-reveal>
+        <button class="look" data-photo="0" data-choice="fade" data-desc="Kort en vol bovenop, met een strakke pony en zijkanten die geleidelijk vervagen."><span><img src="velor-look-0.webp" width="561" height="701" alt="Donker haar met een korte, rechte pony en skin fade" loading="lazy"></span><b>French crop</b></button>
+        <button class="look" data-photo="1" data-choice="fade" data-desc="Een lage overgang langs de slapen en de nek laat de natuurlijke krul bovenop intact."><span><img src="velor-look-1.webp" width="561" height="701" alt="Natuurlijke krullen met een lage overloop en verzorgde baard" loading="lazy"></span><b>Low taper</b></button>
+        <button class="look" data-photo="2" data-choice="cut" data-desc="Zachte lagen houden de lengte luchtig en laten de slag van je haar het werk doen."><span><img src="velor-look-2.webp" width="561" height="701" alt="Halflang, golvend blond haar in losse lagen" loading="lazy"></span><b>Natural flow</b></button>
+        <button class="look" data-photo="3" data-choice="combo" data-desc="Naar achter geföhnd haar met een subtiele glans en een baard met scherpe contouren."><span><img src="velor-look-3.webp" width="561" height="701" alt="Donker achterover gekamd haar met een volle, strak afgewerkte baard" loading="lazy"></span><b>Classic slick back</b></button>
+        <button class="look" data-photo="4" data-choice="blond" data-desc="Een koele, lichte tint die de strakke vorm van een korte buzzcut benadrukt."><span><img src="velor-look-4.webp" width="768" height="1024" alt="Heel kort platinablond haar met korte zijkanten" loading="lazy"></span><b>Platinum buzz</b></button>
+      </div>
+      <div class="track page" aria-hidden="true"><div></div></div>
+    </section>
+    <section class="result dark" id="transformatie" aria-labelledby="change-title">
+      <div class="page">
+        <div class="change-copy" data-reveal>
+          <p class="kicker line">Transformatie</p>
+          <h2 id="change-title">Voor <em>&amp; na</em></h2>
+          <p class="body-text">Van een uitgegroeide coupe naar een strakke mid fade. De lengte bovenop blijft, de zijkanten sluiten weer aan op de baard.</p>
+          <p id="slide-help">Schuif over de foto om te vergelijken.</p>
+          <button class="pill ivory magnet" data-book="combo">Boek haar &amp; baard</button>
+        </div>
+        <div class="comparison" data-reveal>
+          <img src="velor-cut-1.webp" alt="Na de behandeling, opgeschoren zijkanten en een strakke baardlijn" loading="lazy" width="768" height="1024">
+          <img class="before" src="velor-cut-0.webp" alt="Voor de behandeling, uitgegroeid haar en baard" loading="lazy" width="768" height="1024">
+          <span class="tag">Voor</span><span class="tag end">Na</span>
+          <div class="divider" aria-hidden="true"><span><i></i><i></i></span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Voor- en nafoto vergelijken" aria-describedby="slide-help" aria-valuetext="50 procent voor, 50 procent na">
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team paper" aria-labelledby="team-title">
+      <div class="page">
+        <div class="section-head" data-reveal><h2 id="team-title">De <em>barbiers</em></h2><p>Drie stoelen, drie specialismen.</p></div>
+        <div class="team-image frame" data-reveal><img src="velor-team.webp" alt="Het fictieve Velor-team van links naar rechts, Jules, Noah en Finn" width="1254" height="576" loading="lazy"></div>
+        <div class="names" data-reveal>
+          <div><h3>Jules</h3><span>Schaarwerk en lengte</span></div>
+          <div><h3>Noah</h3><span>Fades en baard</span></div>
+          <div><h3>Finn</h3><span>Kleur en styling</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="recensies" aria-labelledby="reviews-title">
+      <div class="page" data-reveal>
+        <svg aria-hidden="true" class="ornament"><use href="#star"/></svg>
+        <h2 id="reviews-title" class="kicker">Fictieve klantrecensies</h2>
+        <div id="quotes" aria-live="polite">
+          <figure><blockquote>“Ik wilde mijn haar laten groeien. Jules zag precies waar er lengte moest blijven en waar het juist lichter kon.”</blockquote><figcaption>Milan &nbsp;·&nbsp; Wassen &amp; knippen</figcaption></figure>
+          <figure hidden><blockquote>“Na een week zitten de zijkanten nog steeds goed. En eindelijk loopt mijn baard mooi over in mijn haar.”</blockquote><figcaption>Samir &nbsp;·&nbsp; Haar &amp; baard</figcaption></figure>
+          <figure hidden><blockquote>“Ik liet Finn een foto zien van een koele blondtint. We bekeken de kleur nog even bij het raam. Precies goed.”</blockquote><figcaption>Victor &nbsp;·&nbsp; Platinablond</figcaption></figure>
+        </div>
+        <div class="review-nav" aria-label="Kies een recensie">
+          <button aria-label="Recensie van Milan" aria-pressed="true" aria-controls="quotes"></button>
+          <button aria-label="Recensie van Samir" aria-pressed="false" aria-controls="quotes"></button>
+          <button aria-label="Recensie van Victor" aria-pressed="false" aria-controls="quotes"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="dark" id="contact">
+    <div class="page">
+      <div class="invite" data-reveal>
+        <h2>Neem <em>plaats.</em></h2>
+        <button class="pill ivory magnet" data-book><svg aria-hidden="true"><use href="#calendar"/></svg>Afspraak maken</button>
+      </div>
+      <div class="contact-grid">
+        <div><h3>Salon</h3><address>Velor Men’s Hair Atelier<br>Atelierkade 18<br>Amsterdam</address></div>
+        <div><h3>Openingstijden</h3>
+          <dl><div><dt>Di – wo</dt><dd>09.00 – 18.00</dd></div><div><dt>Do – vr</dt><dd>10.00 – 20.00</dd></div><div><dt>Zaterdag</dt><dd>09.00 – 17.00</dd></div><div><dt>Zo – ma</dt><dd>Gesloten</dd></div></dl>
+        </div>
+        <div><h3>Contact</h3><p>studio@velor.example</p><p class="smallprint">Velor is een fictieve herenkapper. Het team, de contactgegevens, prijzen, recensies en afspraken dienen als voorbeeld.</p></div>
+      </div>
+      <div class="endmark">
+        <a href="#home" aria-label="Velor, terug naar boven"><svg class="name" viewBox="0 0 3580 660" preserveAspectRatio="none" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      </div>
+      <div class="bottom"><a class="text-link" href="./#portfolio">Terug naar Elusion</a><span>Portfolio van Elusion</span><a href="#home" class="text-link">Naar boven</a></div>
+    </div>
+  </footer>
+
+  <dialog id="viewer" class="dark" aria-labelledby="look-title">
+    <button class="close" aria-label="Lookbook sluiten"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="viewer-in">
+      <img class="full-photo" alt="" width="561" height="701">
+      <div class="look-copy">
+        <p class="kicker line">Lookbook</p>
+        <div aria-live="polite"><h2 id="look-title"></h2><p class="body-text"></p></div>
+        <button id="look-choice" class="pill ivory"></button>
+        <div class="browse"><button id="earlier" class="text-link">Vorige</button><span></span><button id="later" class="text-link">Volgende</button></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="booking" aria-labelledby="appointment-title" aria-describedby="demo-notice">
+    <button class="close" aria-label="Afspraakmodule sluiten"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="book-in">
+      <p class="kicker line">Velor &nbsp; / &nbsp; Demo</p>
+      <h2 id="appointment-title" tabindex="-1">Afspraak maken</h2>
+      <p id="demo-notice">Probeer de stappen met voorbeeldprijzen en fictieve tijden. Er wordt niets gereserveerd.</p>
+      <section id="pick">
+        <h3>Behandeling</h3>
+        <div id="options"></div>
+      </section>
+      <section id="schedule" hidden>
+        <div class="chosen"><p></p><button class="text-link" id="change">Wijzig</button></div>
+        <div class="date-head"><h3 id="period" aria-live="polite"></h3><div class="browse"><button id="last-month" aria-label="Vorige maand">Vorige</button><span></span><button id="new-month" aria-label="Volgende maand">Volgende</button></div></div>
+        <div class="week" aria-hidden="true"><span>ma</span><span>di</span><span>wo</span><span>do</span><span>vr</span><span>za</span><span>zo</span></div>
+        <div id="days" role="group" aria-labelledby="period"></div>
+        <h3 id="slot-heading">Tijdstip</h3>
+        <div id="slots" role="group" aria-labelledby="slot-heading"></div>
+        <button class="pill dark-pill" id="reserve" disabled>Bekijk demoafspraak</button>
+      </section>
+      <section id="recap" hidden>
+        <p>Zo zou je afspraak eruitzien.</p>
+        <dl></dl>
+        <div class="finish"><button class="text-link" id="revise">Aanpassen</button><button class="pill dark-pill" id="done">Sluiten</button></div>
+      </section>
+      <noscript>Schakel JavaScript in om de afspraakmodule te proberen.</noscript>
+    </div>
+  </dialog>
+</body>
+</html>
